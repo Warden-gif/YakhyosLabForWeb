@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex8: Flexbox Nav</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <h1>Exercise 8: Flexbox Nav</h1>
+    <p>Intermediate. Горизонтальное меню, на узком экране вертикальное.</p>
+    <nav aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="../intermediate/ex7.html">Назад: ex7</a>
+      <a href="../intermediate/ex9.html">Дальше: ex9</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article>
+      <h2>Результат</h2>
+<nav class="ex8" aria-label="Пример меню">
+  <a href="#main">Главная</a>
+  <a href="#main">О нас</a>
+  <a href="#main">Контакты</a>
+</nav>
+      <h2>Код решения</h2>
+      <h3>HTML</h3>
+      <pre tabindex="0"><code>&lt;nav class=&quot;ex8&quot; aria-label=&quot;Пример меню&quot;&gt;
+  &lt;a href=&quot;#main&quot;&gt;Главная&lt;/a&gt;
+  &lt;a href=&quot;#main&quot;&gt;О нас&lt;/a&gt;
+  &lt;a href=&quot;#main&quot;&gt;Контакты&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+      <h3>CSS</h3>
+      <pre tabindex="0"><code>.ex8 { display: flex; gap: 1.5rem; padding: 1rem; border: 1px solid var(--line); }
+@media (max-width: 600px) { .ex8 { flex-direction: column; } }</code></pre>
+    </article>
+  </main>
+  <footer><p>Week 3 — CSS Basics Practice. [УКАЖИ СВОЁ ИМЯ И ФАМИЛИЮ]</p></footer>
+</body>
+</html>

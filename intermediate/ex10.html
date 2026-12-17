@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex10: Псевдоклассы</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <h1>Exercise 10: Псевдоклассы</h1>
+    <p>Intermediate. Чередование строк через nth-child.</p>
+    <nav aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="../intermediate/ex9.html">Назад: ex9</a>
+      <a href="../challenging/ex11.html">Дальше: ex11</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article>
+      <h2>Результат</h2>
+<ul class="ex10">
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>Git</li>
+  <li>Deploy</li>
+</ul>
+      <h2>Код решения</h2>
+      <h3>HTML</h3>
+      <pre tabindex="0"><code>&lt;ul class=&quot;ex10&quot;&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;Git&lt;/li&gt;
+  &lt;li&gt;Deploy&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      <h3>CSS</h3>
+      <pre tabindex="0"><code>.ex10 { padding: 0; list-style: none; }
+.ex10 li { padding: .5rem 1rem; }
+.ex10 li:nth-child(odd) { background: var(--soft); }
+.ex10 li::before { content: &quot;✓ &quot;; }</code></pre>
+    </article>
+  </main>
+  <footer><p>Week 3 — CSS Basics Practice. [УКАЖИ СВОЁ ИМЯ И ФАМИЛИЮ]</p></footer>
+</body>
+</html>

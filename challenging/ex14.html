@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex14: Переходы</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <h1>Exercise 14: Переходы</h1>
+    <p>Challenging. Плавное движение с учётом reduced motion.</p>
+    <nav aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="../challenging/ex13.html">Назад: ex13</a>
+      <a href="../challenging/ex15.html">Дальше: ex15</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article>
+      <h2>Результат</h2>
+<button type="button" class="ex14">Наведи на меня</button>
+      <h2>Код решения</h2>
+      <h3>HTML</h3>
+      <pre tabindex="0"><code>&lt;button type=&quot;button&quot; class=&quot;ex14&quot;&gt;Наведи на меня&lt;/button&gt;</code></pre>
+      <h3>CSS</h3>
+      <pre tabindex="0"><code>.ex14 { font: inherit; padding: 1rem 2rem; background: var(--soft); color: inherit; border: 2px solid var(--accent); transition: transform .3s; }
+.ex14:hover, .ex14:focus-visible { transform: translateY(-6px); }
+@media (prefers-reduced-motion: reduce) { .ex14 { transition: none; } }</code></pre>
+    </article>
+  </main>
+  <footer><p>Week 3 — CSS Basics Practice. [УКАЖИ СВОЁ ИМЯ И ФАМИЛИЮ]</p></footer>
+</body>
+</html>

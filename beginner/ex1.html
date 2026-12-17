@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex1: Селекторы</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <h1>Exercise 1: Селекторы</h1>
+    <p>Beginner. Селекторы элемента, класса и потомка.</p>
+    <nav aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="../beginner/ex2.html">Дальше: ex2</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article>
+      <h2>Результат</h2>
+<div class="ex1">
+  <p>Обычный абзац</p>
+  <p class="mark">Абзац с <strong>классом</strong></p>
+</div>
+      <h2>Код решения</h2>
+      <h3>HTML</h3>
+      <pre tabindex="0"><code>&lt;div class=&quot;ex1&quot;&gt;
+  &lt;p&gt;Обычный абзац&lt;/p&gt;
+  &lt;p class=&quot;mark&quot;&gt;Абзац с &lt;strong&gt;классом&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+      <h3>CSS</h3>
+      <pre tabindex="0"><code>.ex1 p { margin: .5rem 0; }
+.ex1 .mark { border-left: 4px solid var(--accent); padding-left: .75rem; }
+.ex1 .mark strong { text-transform: uppercase; }</code></pre>
+    </article>
+  </main>
+  <footer><p>Week 3 — CSS Basics Practice. [УКАЖИ СВОЁ ИМЯ И ФАМИЛИЮ]</p></footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex13: CSS-переменные</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <h1>Exercise 13: CSS-переменные</h1>
+    <p>Challenging. Один набор правил, разные значения переменной.</p>
+    <nav aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="../challenging/ex12.html">Назад: ex12</a>
+      <a href="../challenging/ex14.html">Дальше: ex14</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article>
+      <h2>Результат</h2>
+<p class="ex13">Основной вариант</p>
+<p class="ex13 alt">Альтернативный вариант</p>
+      <h2>Код решения</h2>
+      <h3>HTML</h3>
+      <pre tabindex="0"><code>&lt;p class=&quot;ex13&quot;&gt;Основной вариант&lt;/p&gt;
+&lt;p class=&quot;ex13 alt&quot;&gt;Альтернативный вариант&lt;/p&gt;</code></pre>
+      <h3>CSS</h3>
+      <pre tabindex="0"><code>.ex13 { --frame: var(--accent); border: 3px solid var(--frame); padding: 1rem; }
+.ex13.alt { --frame: var(--ink); border-style: double; border-width: 6px; }</code></pre>
+    </article>
+  </main>
+  <footer><p>Week 3 — CSS Basics Practice. [УКАЖИ СВОЁ ИМЯ И ФАМИЛИЮ]</p></footer>
+</body>
+</html>

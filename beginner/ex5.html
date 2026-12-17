@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex5: Ссылки и кнопки</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <h1>Exercise 5: Ссылки и кнопки</h1>
+    <p>Beginner. Состояния hover и focus-visible.</p>
+    <nav aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="../beginner/ex4.html">Назад: ex4</a>
+      <a href="../intermediate/ex6.html">Дальше: ex6</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article>
+      <h2>Результат</h2>
+<button type="button" class="ex5">Наведи или нажми Tab</button>
+      <h2>Код решения</h2>
+      <h3>HTML</h3>
+      <pre tabindex="0"><code>&lt;button type=&quot;button&quot; class=&quot;ex5&quot;&gt;Наведи или нажми Tab&lt;/button&gt;</code></pre>
+      <h3>CSS</h3>
+      <pre tabindex="0"><code>.ex5 { font: inherit; padding: .75rem 1.25rem; border: 2px solid var(--accent); background: transparent; color: inherit; cursor: pointer; }
+.ex5:hover { text-decoration: underline; border-style: dashed; }
+.ex5:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }</code></pre>
+    </article>
+  </main>
+  <footer><p>Week 3 — CSS Basics Practice. [УКАЖИ СВОЁ ИМЯ И ФАМИЛИЮ]</p></footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex12: Grid areas</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <h1>Exercise 12: Grid areas</h1>
+    <p>Challenging. Макет страницы из именованных областей.</p>
+    <nav aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="../challenging/ex11.html">Назад: ex11</a>
+      <a href="../challenging/ex13.html">Дальше: ex13</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article>
+      <h2>Результат</h2>
+<div class="ex12">
+  <header>Header</header>
+  <aside>Aside</aside>
+  <section aria-label="Контент">Content</section>
+  <footer>Footer</footer>
+</div>
+      <h2>Код решения</h2>
+      <h3>HTML</h3>
+      <pre tabindex="0"><code>&lt;div class=&quot;ex12&quot;&gt;
+  &lt;header&gt;Header&lt;/header&gt;
+  &lt;aside&gt;Aside&lt;/aside&gt;
+  &lt;section aria-label=&quot;Контент&quot;&gt;Content&lt;/section&gt;
+  &lt;footer&gt;Footer&lt;/footer&gt;
+&lt;/div&gt;</code></pre>
+      <h3>CSS</h3>
+      <pre tabindex="0"><code>.ex12 { display: grid; grid-template: &quot;h h&quot; &quot;a c&quot; &quot;f f&quot; / 1fr 3fr; gap: .5rem; }
+.ex12 &gt; * { padding: 1rem; background: var(--soft); }
+.ex12 header { grid-area: h; }
+.ex12 aside { grid-area: a; }
+.ex12 section { grid-area: c; }
+.ex12 footer { grid-area: f; margin: 0; }
+@media (max-width: 600px) { .ex12 { grid-template: &quot;h&quot; &quot;c&quot; &quot;a&quot; &quot;f&quot; / 1fr; } }</code></pre>
+    </article>
+  </main>
+  <footer><p>Week 3 — CSS Basics Practice. [УКАЖИ СВОЁ ИМЯ И ФАМИЛИЮ]</p></footer>
+</body>
+</html>
